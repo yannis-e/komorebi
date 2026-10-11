@@ -126,6 +126,8 @@
       nicotine-plus.enable = true;
       platformio.enable = true;
       emacs.enable = true;
+
+      waydroid.enable = true;
     };
   };
 }
