@@ -49,14 +49,34 @@
         "type": "github"
       }
     },
+    "artcraft": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1793765075,
+        "narHash": "sha256-kKE48izLz0ZHEOv4TD7cC6ERv1U00QpJON1a5DRqWoA=",
+        "owner": "devitek",
+        "repo": "artcraft-nixos",
+        "rev": "112a04f05f56b99297359763930368e24b29c396",
+        "type": "github"
+      },
+      "original": {
+        "owner": "devitek",
+        "repo": "artcraft-nixos",
+        "type": "github"
+      }
+    },
     "dotfiles": {
       "flake": false,
       "locked": {
-        "lastModified": 1791401282,
-        "narHash": "sha256-z3eZH7+U+drUeEIhPrcaMjCObOP9mEoPcPpzwtGP5VQ=",
+        "lastModified": 1795191530,
+        "narHash": "sha256-6Ui35r4mgfEflMDbXnw6TPQsjtgBo9zHAhJie5H8tK4=",
         "owner": "yannis-e",
         "repo": "dotfiles",
-        "rev": "0e6e2c3efe39a50669a33909af4fe6495e84e6e3",
+        "rev": "cb8d3e866f7e6fff79305cdb26ed1f1b258411c6",
         "type": "github"
       },
       "original": {
@@ -571,6 +591,22 @@
     },
     "nixpkgs_3": {
       "locked": {
+        "lastModified": 1791594108,
+        "narHash": "sha256-XK4KceonkwD8LuMAt/vNrz982mXJM5jeHAxMwsUXXAQ=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "6510408d147d8c5e6d76043e899e9251756f6a75",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_4": {
+      "locked": {
         "lastModified": 1790769526,
         "narHash": "sha256-5AIVFLRcx8YAwbFTVPTs7YhwJH7JyHfAQsvXmpovcXI=",
         "owner": "NixOS",
@@ -610,19 +646,39 @@
     "root": {
       "inputs": {
         "KvLibadwaita": "KvLibadwaita",
+        "artcraft": "artcraft",
         "dotfiles": "dotfiles",
         "hjem": "hjem",
         "hyprland": "hyprland",
         "hytale-launcher": "hytale-launcher",
         "nix-gaming": "nix-gaming",
         "nixpkgs": "nixpkgs_2",
+        "solidcraft": "solidcraft",
         "sops-nix": "sops-nix",
         "walls": "walls"
       }
     },
-    "sops-nix": {
+    "solidcraft": {
       "inputs": {
         "nixpkgs": "nixpkgs_3"
+      },
+      "locked": {
+        "lastModified": 1795676475,
+        "narHash": "sha256-NFFSSzVVOOxBIsAz6rfgf1ZCKb0J+Ao1PlA6AT0hNN8=",
+        "owner": "bherbruck",
+        "repo": "solidcraft",
+        "rev": "b0828c5187e0fdae345a8bd5d0ed011bd0f61c22",
+        "type": "github"
+      },
+      "original": {
+        "owner": "bherbruck",
+        "repo": "solidcraft",
+        "type": "github"
+      }
+    },
+    "sops-nix": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_4"
       },
       "locked": {
         "lastModified": 1791103873,

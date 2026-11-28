@@ -14,10 +14,12 @@ in
     mkEnableOption "Emacs with Doom Emacs and Org mode";
 
   config = mkIf config.cfg.programs.emacs.enable {
-    hj.packages = with pkgs; [
+   hj.packages = with pkgs; [
       emacs
+      hunspell
+      hunspellDicts.de_DE
+      hunspellDicts.en_US
     ];
-
     hj.files = {
       ".config/doom/config.el".source =
         "${inputs.dotfiles}/doom/.config/doom/config.el";

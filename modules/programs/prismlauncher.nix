@@ -15,6 +15,7 @@ in
 
   config = mkIf cfg.enable {
     hj.packages = with pkgs; [
+      sdl3
       (prismlauncher.override {
         jdks = [
           temurin-jre-bin-8

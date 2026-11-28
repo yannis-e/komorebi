@@ -10,8 +10,21 @@ let
 in
 {
   options.cfg.hardware.bluetooth.enable = mkEnableOption "bluetooth";
-  config = {
-    hardware.bluetooth.enable = cfg.enable;
-    environment.systemPackages = mkIf cfg.enable [ pkgs.bluetui ];
+
+  config = mkIf cfg.enable {
+    hardware.bluetooth = {
+      enable = true;
+      powerOnBoot = true;
+
+      settings = {
+        General = {
+          Enable = "Source,Sink,Media,Socket";
+        };
+      };
+    };
+
+    environment.systemPackages = [
+      pkgs.bluetui
+    ];
   };
 }

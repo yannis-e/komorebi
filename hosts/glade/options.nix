@@ -12,12 +12,13 @@
       };
 
       networkmanager.enable = true;
-      zram.enable = false;
+      zram.enable = true;
 
       tmpfs = {
         enable = true;
         size = "25%";
       };
+      virtualization.enable = true;
     };
 
     hardware = {
@@ -54,6 +55,7 @@
         };
       };
 
+      printing.enable = true;
       qnap.enable = true;
 
       cliphist.enable = true;
@@ -69,7 +71,9 @@
 
       hyprpaper.enable = true;
       hyprsunset.enable = true;
-      batteryNotifications.enable = true;
+      upower.enable = true;
+      hypridle.enable = true;
+      kanata.enable = true;
     };
 
     programs = {
@@ -127,7 +131,11 @@
       platformio.enable = true;
       emacs.enable = true;
 
-      waydroid.enable = true;
+      quickshell.enable = true;
+      latex.enable = true;
+      artcraft.enable = true;
+      qutebrowser.enable = true;
+      solidcraft.enable = true;
     };
   };
 }

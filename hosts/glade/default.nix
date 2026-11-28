@@ -27,9 +27,15 @@
         kdePackages.francis
         eclipses.eclipse-java
         kdePackages.kdenlive
+<<<<<<< HEAD
         (pkgs.writeShellScriptBin "arduino-ide" ''
           exec ${pkgs.arduino-ide}/bin/arduino-ide --ozone-platform=x11 "$@"
         '')
+=======
+        obsidian
+
+        orca-slicer
+>>>>>>> 102af9f (Updates)
 
         self.packages.${pkgs.stdenv.hostPlatform.system}.wall-picker
         inputs.hytale-launcher.packages.${pkgs.stdenv.hostPlatform.system}.default

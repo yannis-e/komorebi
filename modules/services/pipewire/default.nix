@@ -23,10 +23,10 @@ in
     };
     hj.packages = with pkgs; [
       qpwgraph
-      #easyeffects
       pwvucontrol
       alsa-utils
       playerctl
+      helvum
     ];
     users.users.${config.cfg.core.username}.extraGroups = [
       "audio"

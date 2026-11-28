@@ -39,6 +39,15 @@
     hytale-launcher.url = "github:JPyke3/hytale-launcher-nix";
     
     sops-nix.url = "github:Mic92/sops-nix";
+
+    artcraft = { 
+      url = "github:devitek/artcraft-nixos";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    solidcraft = {
+      url = "github:bherbruck/solidcraft";
+    };
   };
 
   outputs =
